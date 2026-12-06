@@ -1,0 +1,7 @@
+{
+  "name": "Picture Links+",
+  "description": "Tap avatars and banners to view and save them in full size",
+  "authors": [{ "name": "abu5aled18" }],
+  "main": "index.js",
+  "hash": "v1"
+}
